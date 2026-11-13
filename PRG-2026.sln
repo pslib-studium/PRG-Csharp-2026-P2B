@@ -1,7 +1,7 @@
 ﻿
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
-VisualStudioVersion = 17.14.37628.2 d17.14
+VisualStudioVersion = 17.14.37628.2
 MinimumVisualStudioVersion = 10.0.40219.1
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "01-zaklady", "01-zaklady\01-zaklady.csproj", "{53405C5F-2B4E-430A-AFB2-3E6504466479}"
 EndProject
@@ -12,6 +12,8 @@ EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "04-pole", "04-pole\04-pole.csproj", "{A7E6496A-C105-4EEC-ACCF-A87D4E697A99}"
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05-manipulaceSPolem", "05-manipulaceSPolem\05-manipulaceSPolem.csproj", "{4B23D48B-A6D2-4DD2-A746-C1609738BE4E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06-vyjimky", "06-vyjimky\06-vyjimky.csproj", "{C3246E96-E002-4ECD-8232-29771A2C550D}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
@@ -39,6 +41,10 @@ Global
 		{4B23D48B-A6D2-4DD2-A746-C1609738BE4E}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{4B23D48B-A6D2-4DD2-A746-C1609738BE4E}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{4B23D48B-A6D2-4DD2-A746-C1609738BE4E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C3246E96-E002-4ECD-8232-29771A2C550D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C3246E96-E002-4ECD-8232-29771A2C550D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C3246E96-E002-4ECD-8232-29771A2C550D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C3246E96-E002-4ECD-8232-29771A2C550D}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE

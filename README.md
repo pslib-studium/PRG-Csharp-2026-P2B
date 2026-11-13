@@ -49,6 +49,7 @@ dotnet run --project 01-zaklady/01-zaklady.csproj
 | [03 – Podprogramy](03-podprogramy/README.md) | Podprogramy v C# | Parametry a návratové hodnoty, výchozí hodnoty parametrů, `return`, předávání hodnotou, `ref` a `out` |
 | [04 – Pole](04-pole/README.md) | Pole v C# | Vytvoření a inicializace, přístup k prvkům, procházení pole, dvourozměrná a zubatá pole, hodnotový a referenční typ |
 | [05 – Manipulace s polem](05-manipulaceSPolem/README.md) | Operace s poli v C# | Třída `Array`, otočení, kopírování, vyplnění, řazení a vyhledávání, změna velikosti, pole jako parametr funkce |
+| [06 – Výjimky](06-vyjimky/README.md) | Výjimky a nullable typy v C# | Hodnota `null`, nullable typy, `try`, `catch`, `throw`, `finally` a kontrola argumentů |
 
 Další projekty a odkazy budou přibývat postupně podle probírané látky.
 
