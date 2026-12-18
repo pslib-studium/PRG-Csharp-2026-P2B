@@ -23,6 +23,8 @@ Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "09-dedicnost", "09-dedicnos
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "10-polymorfismus", "10-polymorfismus\10-polymorfismus.csproj", "{2AFB59C4-4DEE-4302-AEA6-24CC6ADC6D94}"
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "11-Interface", "11-Interface\11-Interface.csproj", "{AD90DA08-6F3E-43BD-92EC-B5CD371A1AEA}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -69,6 +71,10 @@ Global
 		{2AFB59C4-4DEE-4302-AEA6-24CC6ADC6D94}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{2AFB59C4-4DEE-4302-AEA6-24CC6ADC6D94}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{2AFB59C4-4DEE-4302-AEA6-24CC6ADC6D94}.Release|Any CPU.Build.0 = Release|Any CPU
+		{AD90DA08-6F3E-43BD-92EC-B5CD371A1AEA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD90DA08-6F3E-43BD-92EC-B5CD371A1AEA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD90DA08-6F3E-43BD-92EC-B5CD371A1AEA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD90DA08-6F3E-43BD-92EC-B5CD371A1AEA}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
