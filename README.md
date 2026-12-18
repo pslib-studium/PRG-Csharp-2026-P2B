@@ -52,6 +52,9 @@ dotnet run --project 01-zaklady/01-zaklady.csproj
 | [06 – Výjimky](06-vyjimky/README.md) | Výjimky a nullable typy v C# | Hodnota `null`, nullable typy, `try`, `catch`, `throw`, `finally` a kontrola argumentů |
 | [07 – Třída](07-trida/README.md) | Třídy a objekty v C# | Třída, atributy, vlastnosti, konstruktor, metody a modifikace pole |
 | [08 – Statika](08-statika/README.md) | Statické členy v C# | Statické třídy, metody a pole, sdílený stav a rozdíly oproti instančním členům |
+| [09 – Dědičnost](09-dedicnost/README.md) | Dědičnost tříd v C# | Základní třída `Person`, odvozené třídy `Student` a `Teacher`, modifikátor `protected` a volání konstruktoru pomocí `base` |
+| [10 – Polymorfismus](10-polymorfismus/README.md) | Přepisování a polymorfní volání metod | `virtual` a `override`, přepsání `ToString()` a polymorfní výpočet platu zaměstnance a manažera |
+| [11 – Rozhraní](11-Interface/README.md) | Rozhraní v C# | Implementace `IReadable` a `IMedium` ve třídách `Book` a `Magazine`, čtení přes společné rozhraní `IReadable` |
 
 Další projekty a odkazy budou přibývat postupně podle probírané látky.
 
